@@ -92,7 +92,7 @@ export default function Hero() {
             <div className="hero-tech-list">
               <span>Java</span>
               <span>Typescript</span>
-              <span>MERN</span>
+              <span>Next.js</span>
               <span>Databases</span>
             </div>
           </div>

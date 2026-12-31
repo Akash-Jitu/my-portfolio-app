@@ -414,6 +414,20 @@ main {
     min-height: 70px;
   }
 
+  .hero-visual {
+    display: none !important;
+  }
+
+  .mobile-view-blogs-button {
+    display: block;
+    align-self: flex-start;
+    margin: 10px 8px 0;
+    cursor: pointer;
+  }
+
+  .navbar-inner {
+    min-height: 70px;
+  }
   .desktop-nav,
   .navbar-controls {
     display: none;
@@ -2082,7 +2096,6 @@ main section[id] {
   scroll-margin-top: 110px;
 }
 
-
 /* ========================================
    FOOTER SECTION
 ======================================== */
@@ -2273,7 +2286,6 @@ main section[id] {
     gap: 15px;
   }
 }
-
 
 .footer-contact p,
 .footer-contact a {

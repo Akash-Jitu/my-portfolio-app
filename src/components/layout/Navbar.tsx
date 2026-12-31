@@ -216,6 +216,19 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+                          {/* Mobile View Blogs Button */}
+              <button
+                type="button"
+                className="view-blogs-button mobile-view-blogs-button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setBlogsNotice(true);
+                  window.setTimeout(() => setBlogsNotice(false), 2500);
+                }}
+              >
+                View Blogs
+              </button>
+
             </motion.div>
           )}
         </AnimatePresence>
